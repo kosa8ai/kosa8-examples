@@ -1,0 +1,2 @@
+# Recipes 01, 02 and 03 use the kosa8 Python SDK. 00 and 06 need only the standard library.
+kosa8>=0.8.0
