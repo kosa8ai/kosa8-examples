@@ -88,7 +88,7 @@ The local list comes from an older CLI (0.19.1); the current release (v0.23.0) m
 
 ## Cost
 
-Local: your own hardware, with a signed-in account (free Starter, no card). Hosted: sandboxes the agent creates use kosa8 Cloud usage; Starter (no card) gives $10 of one-time Cloud usage and never bills. Plans and rates: https://kosa8.com/pricing/
+Local: your own hardware, with a signed-in account (free Starter, no card). Hosted: sandboxes the agent creates use kosa8 Cloud usage; Starter (no card) never bills. Plans and rates: https://kosa8.com/pricing/
 
 ## Run status
 

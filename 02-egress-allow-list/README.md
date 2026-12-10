@@ -52,7 +52,7 @@ Background: https://docs.kosa8.com/guides/cloud-egress/ and https://kosa8.com/bl
 
 ## Cost
 
-Runs on kosa8 Cloud: one `python` template sandbox for under a minute. Egress rules are included in the free Starter tier and every plan. Starter (no card) gives $10 of one-time Cloud usage and never bills. Plans and rates: https://kosa8.com/pricing/
+Runs on kosa8 Cloud: one `python` template sandbox for under a minute. Egress rules are included in the free Starter tier and every plan. Starter (no card) never bills. Plans and rates: https://kosa8.com/pricing/
 
 ## Run status
 
