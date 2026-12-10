@@ -44,7 +44,7 @@ If an entry was edited, `verify` exits non-zero and prints, for example, `audit 
 
 ## Cost
 
-Local, on your own hardware, with a signed-in account (free Starter, no card). The pricing page lists "Audit export and SIEM" as a Team and Scale feature: https://kosa8.com/pricing/
+Local, on your own hardware, with a signed-in account. The pricing page lists "Audit export and SIEM" as a Team and Scale feature: https://kosa8.com/pricing/
 
 ## Run status
 

@@ -50,7 +50,7 @@ deleted sandbox sbx_...
 
 ## Cost
 
-Runs on kosa8 Cloud: one 2 vCPU / 4 GB sandbox for under a minute. Secrets are included in the free Starter tier and every plan. Starter (no card) never bills. Plans and rates: https://kosa8.com/pricing/
+Runs on kosa8 Cloud: one 2 vCPU / 4 GB sandbox for under a minute. Secrets are included in every plan. Plans and rates: https://kosa8.com/pricing/
 
 ## Run status
 

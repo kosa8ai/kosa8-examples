@@ -8,7 +8,7 @@
 
 ```
 curl -fsSL https://kosa8.com/install | sh
-kosa8 login              # free Starter, no card
+kosa8 login              # sign in
 kosa8 daemon start
 kosa8 doctor             # confirms the machine, the sign-in and the daemon
 ./rewind_demo.sh         # or: ./rewind_demo.sh my-sandbox-name
@@ -54,7 +54,7 @@ customer records: 3 rows
 
 ## Cost
 
-Local sandboxes run on your own hardware. A signed-in account is needed: the free Starter tier (no card) includes Save & undo, as does every plan. Plans: https://kosa8.com/pricing/
+Local sandboxes run on your own hardware. A signed-in account is needed; every plan includes Save & undo. Plans: https://kosa8.com/pricing/
 
 ## Run status
 
