@@ -57,7 +57,7 @@ HTTP 200
 When the hourly runs were used up earlier the same morning, the same call answered:
 
 ```
-HTTP 402 signup_required: The free kosa8 trial for AI agents is used up for now; to keep running code, sign up free (Starter: $10 of usage, no card) by running `kosa8 login` or at https://app.kosa8.com/signup.
+HTTP 402 signup_required: The kosa8 demo for AI agents is used up for now; to keep running code, sign up and pick a plan at checkout (...) by running `kosa8 login`, at https://app.kosa8.com/signup, ...
 ```
 
 ## What this does not do
@@ -68,7 +68,7 @@ HTTP 402 signup_required: The free kosa8 trial for AI agents is used up for now;
 
 ## Cost
 
-Free, no account. In the browser, https://kosa8.com/try/ gives its own free allowance. After that, the free Starter tier (no card) never bills. Plans: https://kosa8.com/pricing/
+Free, no account. In the browser, https://kosa8.com/try/ gives its own free allowance. After that, kosa8 Cloud needs a paid plan: pick one at https://kosa8.com/pricing/.
 
 ## Run status
 

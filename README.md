@@ -31,7 +31,7 @@ Then `kosa8 login` (or sign up at https://app.kosa8.com/signup) and, for kosa8 C
 
 ## Cost
 
-The free Starter tier needs no card: once the sign-up email is confirmed it gives 60-minute sessions and outbound network to an allow-list. It stops at the limit and never sends a bill. When you outgrow Starter, the plans (Solo, Pro, Team, Scale) and their limits are on the pricing page: https://kosa8.com/pricing/
+kosa8 Cloud needs a paid plan (Solo, Pro, Team or Scale): pick one at https://kosa8.com/pricing/, which also lists each plan's limits.
 
 ## Links
 

@@ -19,7 +19,7 @@ The script:
 3. narrows the policy while the sandbox runs to `{"internet": false}` and repeats both: now both are refused;
 4. deletes the sandbox, even on error.
 
-On the free Starter tier, a sandbox's list must stay inside the Starter allow-list (package registries, GitHub, Hugging Face and model APIs); `pypi` is inside it.
+Which hosts a sandbox's list may name depends on the plan (https://kosa8.com/pricing/); `pypi` is allowed on every plan.
 
 ## Expected output
 
@@ -52,7 +52,7 @@ Background: https://docs.kosa8.com/guides/cloud-egress/ and https://kosa8.com/bl
 
 ## Cost
 
-Runs on kosa8 Cloud: one `python` template sandbox for under a minute. Egress rules are included in the free Starter tier and every plan. Starter (no card) never bills. Plans and rates: https://kosa8.com/pricing/
+Runs on kosa8 Cloud: one `python` template sandbox for under a minute. Egress rules are included in every plan. Plans and rates: https://kosa8.com/pricing/
 
 ## Run status
 

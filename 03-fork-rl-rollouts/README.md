@@ -44,12 +44,12 @@ deleted base and every copy
 
 - No GPUs on kosa8 Cloud: the model and trainer run on your side; kosa8 runs the environments.
 - One region: us-ash1 (Ashburn, Virginia).
-- Every copy counts toward your plan's running limit. The free Starter tier and Solo run 2 at once, so this recipe (N + 2 at once) needs a plan with a higher running limit, or a +10 running pack; the script says so and stops rather than failing halfway.
+- Every copy counts toward your plan's running limit. If this recipe (N + 2 at once) needs more than your plan runs at once, pick a plan with a higher running limit, or add a +10 running pack; the script says so and stops rather than failing halfway.
 - The toy policy and grader are placeholders. A grader runs at most 90 s and only with what the copy already has (no network).
 
 ## Cost
 
-Runs on kosa8 Cloud: N + 2 small `python` template sandboxes for about a minute. The rate for the python template above a plan's hours, the running limits by plan (Starter and Solo 2, Pro 10, Team 25, Scale up to 1,000) and the add-on packs are on https://kosa8.com/pricing/
+Runs on kosa8 Cloud: N + 2 small `python` template sandboxes for about a minute. The rate for the python template above a plan's hours, the running limits by plan and the add-on packs are on https://kosa8.com/pricing/
 
 ## Run status
 
