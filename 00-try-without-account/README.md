@@ -68,7 +68,7 @@ HTTP 402 signup_required: The free kosa8 trial for AI agents is used up for now;
 
 ## Cost
 
-Free, no account. In the browser, https://kosa8.com/try/ gives its own free allowance. After that, the free Starter tier (no card) gives $10 of one-time kosa8 Cloud usage and never bills. Plans: https://kosa8.com/pricing/
+Free, no account. In the browser, https://kosa8.com/try/ gives its own free allowance. After that, the free Starter tier (no card) never bills. Plans: https://kosa8.com/pricing/
 
 ## Run status
 
